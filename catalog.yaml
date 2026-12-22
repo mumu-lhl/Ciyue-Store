@@ -193,3 +193,335 @@ items:
       files:
         - de_DE.aff
         - de_DE.dic
+
+  - id: ppocr-v6-small
+    type: ocr_model
+    name: PP-OCRv6 Small
+    description: |
+      Balances accuracy and size for Latin, Chinese, and Japanese text. A good default on most devices.
+    translations:
+      zh:
+        name: PP-OCRv6 Small
+        description: |
+          兼顾拉丁、中文与日文文本的精度与体积，适合作为大多数设备的默认选择。
+      ru:
+        name: PP-OCRv6 Small (рекомендуется)
+        description: |
+          Хороший баланс точности и размера для латиницы, китайского и японского текста. Подходит большинству устройств.
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx
+    languages:
+      - en
+      - zh
+      - ja
+    format: ppocr
+    extract: false
+    recommended: true
+    scripts:
+      - latin
+      - chinese
+      - japanese
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: ppocr-v6-medium
+    type: ocr_model
+    name: PP-OCRv6 Medium
+    description: |
+      Higher accuracy than Small for Latin, Chinese, and Japanese text, at the cost of a larger download and more memory use.
+    translations:
+      zh:
+        name: PP-OCRv6 Medium
+        description: |
+          面向拉丁、中文与日文文本，识别精度高于 Small，但下载体积更大、内存占用更高。
+      ru:
+        name: PP-OCRv6 Medium
+        description: |
+          Точнее, чем Small, для латиницы, китайского и японского текста, но требует больше места и памяти.
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx
+    languages:
+      - en
+      - zh
+      - ja
+    format: ppocr
+    extract: false
+    scripts:
+      - latin
+      - chinese
+      - japanese
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: ppocr-v6-tiny
+    type: ocr_model
+    name: PP-OCRv6 Tiny
+    description: |
+      A smaller and faster recognition model for Latin, Chinese, and Japanese. Best when storage or speed matters more than accuracy.
+    translations:
+      zh:
+        name: PP-OCRv6 Tiny
+        description: |
+          面向拉丁、中文与日文文本的更小、更快的识别模型，适合更看重存储或速度而非精度的场景。
+      ru:
+        name: PP-OCRv6 Tiny
+        description: |
+          Меньшая и более быстрая модель для латиницы, китайского и японского. Подходит, когда важнее скорость и размер.
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_rec_onnx
+    languages:
+      - en
+      - zh
+      - ja
+    format: ppocr
+    extract: false
+    scripts:
+      - latin
+      - chinese
+      - japanese
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: ppocr-v5-latin
+    type: ocr_model
+    name: PP-OCRv5 Mobile Latin
+    description: |
+      A compact Latin-script recognition model. Useful as an alternative when the v6 model misreads a particular font.
+    translations:
+      zh:
+        name: PP-OCRv5 Mobile Latin
+        description: |
+          轻量的拉丁字母识别模型，当 v6 模型误读某种字体时可作为替代方案。
+      ru:
+        name: PP-OCRv5 Mobile Latin
+        description: |
+          Компактная модель для латиницы. Альтернатива модели v6, если она плохо читает конкретный шрифт.
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec_onnx
+    languages:
+      - en
+    format: ppocr
+    extract: false
+    scripts:
+      - latin
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/latin_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: ppocr-v5-cyrillic
+    type: ocr_model
+    name: PP-OCRv5 Mobile Cyrillic
+    description: |
+      Распознавание русского, украинского, болгарского, сербского и других языков с кириллицей.
+    translations:
+      en:
+        name: PP-OCRv5 Mobile Cyrillic
+        description: |
+          Recognition for Russian, Ukrainian, Bulgarian, Serbian, and other Cyrillic-script languages.
+      zh:
+        name: PP-OCRv5 Mobile Cyrillic
+        description: |
+          支持俄语、乌克兰语、保加利亚语、塞尔维亚语等西里尔字母语言文本识别。
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec_onnx
+    languages:
+      - ru
+      - uk
+      - bg
+      - sr
+      - mk
+      - kk
+    format: ppocr
+    extract: false
+    recommended: true
+    scripts:
+      - cyrillic
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/cyrillic_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: ppocr-v5-korean
+    type: ocr_model
+    name: PP-OCRv5 Mobile Korean
+    description: |
+      한국어 텍스트 인식을 위한 모델입니다.
+    translations:
+      en:
+        name: PP-OCRv5 Mobile Korean
+        description: |
+          Recognition for Korean text.
+      zh:
+        name: PP-OCRv5 Mobile Korean
+        description: |
+          支持韩文文本识别。
+      ru:
+        name: PP-OCRv5 Mobile Korean
+        description: |
+          Распознавание корейского текста.
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx
+    languages:
+      - ko
+    format: ppocr
+    extract: false
+    recommended: true
+    scripts:
+      - korean
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: ppocr-v5-devanagari
+    type: ocr_model
+    name: PP-OCRv5 Mobile Devanagari
+    description: |
+      हिंदी, मराठी, नेपाली और अन्य देवनागरी-लिपि भाषाओं के पाठ की पहचान के लिए।
+    translations:
+      en:
+        name: PP-OCRv5 Mobile Devanagari
+        description: |
+          Recognition for Hindi, Marathi, Nepali, and other Devanagari-script languages.
+      zh:
+        name: PP-OCRv5 Mobile Devanagari
+        description: |
+          支持印地语、马拉地语、尼泊尔语等天城文语言文本识别。
+      ru:
+        name: PP-OCRv5 Mobile Devanagari
+        description: |
+          Распознавание хинди, маратхи, непальского и других языков с письмом деванагари.
+    author: PaddleOCR
+    license: Apache-2.0
+    sourceUrl: https://huggingface.co/PaddlePaddle/devanagari_PP-OCRv5_mobile_rec_onnx
+    languages:
+      - hi
+      - mr
+      - ne
+    format: ppocr
+    extract: false
+    recommended: true
+    scripts:
+      - devanagari
+    source:
+      type: direct
+      files:
+        - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+          filename: det.onnx
+        - url: https://huggingface.co/PaddlePaddle/devanagari_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.onnx
+          filename: rec.onnx
+        - url: https://huggingface.co/PaddlePaddle/devanagari_PP-OCRv5_mobile_rec_onnx/resolve/main/inference.yml
+          filename: inference.yml
+
+  - id: open-learner-dict
+    type: dictionary
+    name: 开源英汉双解学习词典 (Open Learner Dict)
+    description: |
+      开源结构化英汉双解学习词典，释义、例句、语法标注与 CEFR 等级等均由大语言模型从零编写并交叉审校（非人工编纂），含多义项中英双解、双语例句、词形变化、同反义词、易错提醒与 CEFR/国内考试/NGSL/NAWL 词表，支持词条内繁简与纯英英切换。纯文字版，不含离线发音。
+    translations:
+      en:
+        name: Open Learner Dict
+        description: |
+          Open-source structured English–Chinese learner dictionary. Definitions, example sentences, grammar labels, CEFR levels, and related data are written from scratch and cross-reviewed by large language models (not human-compiled). Includes multi-sense bilingual entries, example sentences, inflections, synonyms and antonyms, usage notes, and CEFR/exam/NGSL/NAWL word lists; supports in-entry Simplified/Traditional and English-only toggles. Text-only edition without offline audio.
+      ja:
+        name: Open Learner Dict（英中学習辞典）
+        description: |
+          オープンソースの構造化英中学習辞典。語義・例文・文法ラベル・CEFR レベルなどは大規模言語モデルがゼロから執筆し相互レビューを行ったもので（人手による編纂ではありません）、多義項の英中対訳、例文、活用形、類義語・反意語、注意点、CEFR・試験・NGSL/NAWL 語彙リストを収録。語義内で簡体字・繁体字や英語のみの表示を切り替え可能。オフライン音声なしのテキスト版。
+      zh_HK:
+        name: 開源英漢雙解學習詞典 (Open Learner Dict)
+        description: |
+          開源結構化英漢雙解學習詞典，釋義、例句、語法標註與 CEFR 等級等均由大型語言模型從零編寫並交叉審校（非人工編纂），含多義項中英雙解、雙語例句、詞形變化、同反義詞、易錯提醒與 CEFR/國內考試/NGSL/NAWL 詞表，支援詞條內繁簡與純英英切換。純文字版，不含離線發音。
+      zh_TW:
+        name: 開源英漢雙解學習詞典 (Open Learner Dict)
+        description: |
+          開源結構化英漢雙解學習詞典，釋義、例句、語法標註與 CEFR 等級等均由大型語言模型從零編寫並交叉審校（非人工編纂），含多義項中英雙解、雙語例句、詞形變化、同反義詞、易錯提醒與 CEFR/國內考試/NGSL/NAWL 詞表，支援詞條內繁簡與純英英切換。純文字版，不含離線發音。
+    author: greypapl
+    license: CC-BY-SA-4.0
+    sourceUrl: https://github.com/greypapl/open-learner-dict
+    languages:
+      - en
+      - zh
+    format: mdx
+    extract: true
+    source:
+      type: github_release
+      repo: greypapl/open-learner-dict
+      assetPattern: "open-learner-dict-*-mdx.zip"
+
+  - id: open-learner-dict-audio
+    type: dictionary
+    name: 开源英汉双解学习词典（离线发音版）(Open Learner Dict)
+    description: |
+      开源结构化英汉双解学习词典的离线发音版，词典内容与纯文字版一致（释义与例句由大语言模型编写并交叉审校），内置 5 万余条由 Qwen3-TTS 模型合成的离线美/英双音（覆盖核心词与 A1–B2 核心短语），点击词条内发音按钮即可离线播放。体积约 359 MB。
+    translations:
+      en:
+        name: Open Learner Dict (Offline Audio)
+        description: |
+          Offline-audio edition of the open-source structured English–Chinese learner dictionary. Same dictionary content as the text-only edition (definitions and examples written and cross-reviewed by large language models), plus more than 50,000 offline US/UK pronunciation clips synthesized by the Qwen3-TTS model (core words and A1–B2 core phrases), playable from the entry's pronunciation buttons. About 359 MB.
+      ja:
+        name: Open Learner Dict（オフライン音声付き）
+        description: |
+          オープンソースの構造化英中学習辞典のオフライン音声版。辞典の内容はテキスト版と同じで（語義・例文は大規模言語モデルが執筆し相互レビュー）、Qwen3-TTS モデルで合成した 5 万件を超える米英両方のオフライン音声（コア語彙と A1–B2 のコア熟語を収録）を内蔵し、語義内の発音ボタンからオフライン再生できます。サイズは約 359 MB。
+      zh_HK:
+        name: 開源英漢雙解學習詞典（離線發音版）(Open Learner Dict)
+        description: |
+          開源結構化英漢雙解學習詞典的離線發音版，詞典內容與純文字版一致（釋義與例句由大型語言模型編寫並交叉審校），內置 5 萬餘條由 Qwen3-TTS 模型合成的離線美/英雙音（覆蓋核心詞與 A1–B2 核心短語），點擊詞條內發音按鈕即可離線播放。體積約 359 MB。
+      zh_TW:
+        name: 開源英漢雙解學習詞典（離線發音版）(Open Learner Dict)
+        description: |
+          開源結構化英漢雙解學習詞典的離線發音版，詞典內容與純文字版一致（釋義與例句由大型語言模型編寫並交叉審校），內置 5 萬餘條由 Qwen3-TTS 模型合成的離線美/英雙音（覆蓋核心詞與 A1–B2 核心短語），點擊詞條內發音按鈕即可離線播放。體積約 359 MB。
+    author: greypapl
+    license: CC-BY-SA-4.0
+    sourceUrl: https://github.com/greypapl/open-learner-dict
+    languages:
+      - en
+      - zh
+    format: mdx
+    extract: true
+    source:
+      type: github_release
+      repo: greypapl/open-learner-dict
+      assetPattern: "open-learner-dict-*-mdx-audio.zip"

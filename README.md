@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh.md)
 
-Official resource catalog for [Ciyue](https://github.com/mumu-lhl/Ciyue), providing legally licensed dictionaries, Hunspell morphological data, and pronunciation audio packs.
+Official resource catalog for [Ciyue](https://github.com/mumu-lhl/Ciyue), providing legally licensed dictionaries, Hunspell morphological data, OCR models, and pronunciation audio packs.
 
 ## Catalog Format (`catalog.yaml`)
 
@@ -20,7 +20,7 @@ items:
 | Field | Type | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `id` | string | Yes | Unique lowercase slug (`^[a-z0-9][a-z0-9_-]*$`). |
-| `type` | string | Yes | Resource category: `dictionary`, `hunspell`, or `audio`. |
+| `type` | string | Yes | Resource category: `dictionary`, `hunspell`, `audio`, or `ocr_model`. |
 | `name` | string | Yes | Display name shown in the store. |
 | `description` | string | No | Short description (supports YAML multiline `\|`). |
 | `translations` | object | No | Optional per-language overrides for `name`/`description`. Keys are base or region language tags (e.g. `en`, `zh`, `zh_TW`). Missing fields fall back to the item's default `name`/`description`. |
@@ -28,8 +28,10 @@ items:
 | `license` | string | Yes | License identifier (e.g. `MIT`, `GPL-3.0`, `CC-BY-SA-4.0`). |
 | `sourceUrl` | string | Yes | Upstream homepage or repository URL (`http://` or `https://`). |
 | `languages` | list[string] | No | ISO language codes (e.g. `["en", "zh"]`, `["ja"]`). |
-| `format` | string | Yes | `mdx`, `stardict`, `zim`, `hunspell`, `audio_mdd`, `audio_zip`, or `audio_zips`. |
-| `extract` | bool | No | Whether downloaded `.zip` files should be extracted. Defaults to `false` (keep `false` for `audio_zip` / `audio_zips` and `hunspell` raw files; set `true` for zipped dictionaries). |
+| `format` | string | Yes | `mdx`, `stardict`, `zim`, `hunspell`, `audio_mdd`, `audio_zip`, `audio_zips`, or `ppocr`. |
+| `extract` | bool | No | Whether downloaded `.zip` files should be extracted. Defaults to `false` (keep `false` for `audio_zip` / `audio_zips`, `hunspell` raw files, and `ppocr` packages; set `true` for zipped dictionaries). |
+| `recommended` | bool | No | Marks the item as the suggested choice (shown as a "Recommended" badge). |
+| `scripts` | list[string] | OCR models only | Writing systems an OCR model recognizes (`latin`, `cyrillic`, `chinese`, `japanese`, `korean`, `devanagari`). Required and non-empty for `ocr_model` items. |
 | `source` | object | Yes | Download source configuration (see below). |
 
 ### Multilingual metadata
@@ -106,6 +108,34 @@ source:
       filename: dict.mdx
     - url: https://example.com/dict.mdd
       filename: dict.mdd
+```
+
+### OCR Model Items
+
+An `ocr_model` item uses `format: ppocr` and a `direct` source containing a complete package: the shared detector (`det.onnx`), the recognition model (`rec.onnx`), and the inference YAML (`inference.yml`). The downloaded names are the layout the native engine reads, so explicit `filename` values are required:
+
+```yaml
+- id: ppocr-v6-small
+  type: ocr_model
+  name: PP-OCRv6 Small
+  description: Balances accuracy and size for Latin, Chinese, and Japanese text.
+  author: PaddleOCR
+  license: Apache-2.0
+  sourceUrl: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx
+  languages: [en, zh, ja]
+  format: ppocr
+  extract: false
+  recommended: true
+  scripts: [latin, chinese, japanese]
+  source:
+    type: direct
+    files:
+      - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+        filename: det.onnx
+      - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.onnx
+        filename: rec.onnx
+      - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.yml
+        filename: inference.yml
 ```
 
 ## Branch & Release Workflow

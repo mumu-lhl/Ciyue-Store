@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh.md)
 
-[词悦（Ciyue）](https://github.com/mumu-lhl/Ciyue) 的官方资源商店清单仓库，用于收录并分发**授权合法**的词典、Hunspell 词形数据与语音包。
+[词悦（Ciyue）](https://github.com/mumu-lhl/Ciyue) 的官方资源商店清单仓库，用于收录并分发**授权合法**的词典、Hunspell 词形数据、OCR 模型与语音包。
 
 ## 清单格式说明（`catalog.yaml`）
 
@@ -20,7 +20,7 @@ items:
 | 字段 | 类型 | 必填 | 说明 |
 | :--- | :--- | :--- | :--- |
 | `id` | string | 是 | 全局唯一小写标识（正则：`^[a-z0-9][a-z0-9_-]*$`）。 |
-| `type` | string | 是 | 资源类型：`dictionary`（词典）、`hunspell` 或 `audio`（语音包）。 |
+| `type` | string | 是 | 资源类型：`dictionary`（词典）、`hunspell`、`audio`（语音包）或 `ocr_model`（OCR 模型）。 |
 | `name` | string | 是 | 商店中展示的名称。 |
 | `description` | string | 否 | 简介（支持 YAML 多行文本 `\|`）。 |
 | `translations` | object | 否 | 多语言覆盖 `name`/`description`。key 为基础语言或地区标签（如 `en`、`zh`、`zh_TW`）；缺失字段回退到该条目的默认 `name`/`description`。 |
@@ -28,8 +28,10 @@ items:
 | `license` | string | 是 | 授权协议（如 `MIT`、`GPL-3.0`、`CC-BY-SA-4.0`）。 |
 | `sourceUrl` | string | 是 | 资源上游主页或仓库地址（`http://` 或 `https://`）。 |
 | `languages` | list[string] | 否 | 语言代码列表（如 `["en", "zh"]`、`["ja"]`）。 |
-| `format` | string | 是 | 格式标识：`mdx`、`stardict`、`zim`、`hunspell`、`audio_mdd`、`audio_zip` 或 `audio_zips`。 |
-| `extract` | bool | 否 | 下载后是否解压 `.zip` 压缩包，默认 `false`（语音包 `audio_zip`/`audio_zips` 与直链 `.aff`/`.dic` 保持 `false`；词典压缩包设为 `true`）。 |
+| `format` | string | 是 | 格式标识：`mdx`、`stardict`、`zim`、`hunspell`、`audio_mdd`、`audio_zip`、`audio_zips` 或 `ppocr`。 |
+| `extract` | bool | 否 | 下载后是否解压 `.zip` 压缩包，默认 `false`（语音包 `audio_zip`/`audio_zips`、直链 `.aff`/`.dic` 与 `ppocr` 模型包保持 `false`；词典压缩包设为 `true`）。 |
+| `recommended` | bool | 否 | 标记该条目为推荐项（商店中显示“推荐”徽标）。 |
+| `scripts` | list[string] | 仅 OCR 模型 | OCR 模型可识别的文字系统（`latin`、`cyrillic`、`chinese`、`japanese`、`korean`、`devanagari`）。`ocr_model` 条目必填且不能为空。 |
 | `source` | object | 是 | 下载来源配置（见下文）。 |
 
 ### 多语言文案
@@ -106,6 +108,34 @@ source:
       filename: dict.mdx
     - url: https://example.com/dict.mdd
       filename: dict.mdd
+```
+
+### OCR 模型条目
+
+`ocr_model` 条目使用 `format: ppocr`，并通过 `direct` 来源下载一个完整的模型包：共享检测模型（`det.onnx`）、识别模型（`rec.onnx`）以及推理配置（`inference.yml`）。下载后的文件名即原生引擎读取的布局，因此必须显式指定 `filename`：
+
+```yaml
+- id: ppocr-v6-small
+  type: ocr_model
+  name: PP-OCRv6 Small
+  description: Balances accuracy and size for Latin, Chinese, and Japanese text.
+  author: PaddleOCR
+  license: Apache-2.0
+  sourceUrl: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx
+  languages: [en, zh, ja]
+  format: ppocr
+  extract: false
+  recommended: true
+  scripts: [latin, chinese, japanese]
+  source:
+    type: direct
+    files:
+      - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx
+        filename: det.onnx
+      - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.onnx
+        filename: rec.onnx
+      - url: https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.yml
+        filename: inference.yml
 ```
 
 ## 分支与同步流程

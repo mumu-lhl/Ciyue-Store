@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 
 import yaml
 
-VALID_TYPES = {"dictionary", "hunspell", "audio"}
+VALID_TYPES = {"dictionary", "hunspell", "audio", "ocr_model"}
 VALID_FORMATS = {
     "mdx",
     "stardict",
@@ -21,6 +21,7 @@ VALID_FORMATS = {
     "audio_mdd",
     "audio_zip",
     "audio_zips",
+    "ppocr",
 }
 VALID_SOURCE_TYPES = {"github_release", "github_raw", "direct"}
 REPO_PATTERN = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
@@ -110,6 +111,25 @@ def validate_catalog_data(data: Any) -> list[str]:
         extract = item.get("extract")
         if extract is not None and not isinstance(extract, bool):
             errors.append(f"{label}: 'extract' must be a boolean if provided.")
+
+        recommended = item.get("recommended")
+        if recommended is not None and not isinstance(recommended, bool):
+            errors.append(f"{label}: 'recommended' must be a boolean if provided.")
+
+        scripts = item.get("scripts")
+        if scripts is not None:
+            if not isinstance(scripts, list) or not all(
+                _is_non_empty_str(script) for script in scripts
+            ):
+                errors.append(
+                    f"{label}: 'scripts' must be a list of non-empty strings."
+                )
+        if item_type == "ocr_model" and (
+            not isinstance(scripts, list) or not scripts
+        ):
+            errors.append(
+                f"{label}: OCR model requires a non-empty 'scripts' list."
+            )
 
         translations = item.get("translations")
         if translations is not None:
@@ -212,6 +232,16 @@ def validate_catalog_data(data: Any) -> list[str]:
                 errors.append(
                     f"{label}: direct source requires a valid 'url' or non-empty 'files' list."
                 )
+            elif valid_list:
+                for f in files:
+                    if (
+                        isinstance(f, dict)
+                        and "filename" in f
+                        and not _is_non_empty_str(f.get("filename"))
+                    ):
+                        errors.append(
+                            f"{label}: direct file 'filename' must be a non-empty string."
+                        )
 
     return errors
 
