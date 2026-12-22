@@ -133,6 +133,117 @@ class ValidateCatalogTest(unittest.TestCase):
         )
         self.assertTrue(any("'name'" in e for e in invalid))
 
+    def test_ocr_model_item_is_accepted(self) -> None:
+        errors = validate_catalog_data(
+            {
+                "schemaVersion": 1,
+                "items": [
+                    {
+                        "id": "ppocr-v6-small",
+                        "type": "ocr_model",
+                        "name": "PP-OCRv6 Small",
+                        "author": "PaddleOCR",
+                        "license": "Apache-2.0",
+                        "sourceUrl": "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx",
+                        "languages": ["en", "zh", "ja"],
+                        "format": "ppocr",
+                        "extract": False,
+                        "recommended": True,
+                        "scripts": ["latin", "chinese", "japanese"],
+                        "source": {
+                            "type": "direct",
+                            "files": [
+                                {
+                                    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx",
+                                    "filename": "det.onnx",
+                                },
+                                {
+                                    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.onnx",
+                                    "filename": "rec.onnx",
+                                },
+                                {
+                                    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec_onnx/resolve/main/inference.yml",
+                                    "filename": "inference.yml",
+                                },
+                            ],
+                        },
+                    }
+                ],
+            }
+        )
+        self.assertEqual(errors, [])
+
+    def test_ocr_model_requires_scripts(self) -> None:
+        errors = validate_catalog_data(
+            {
+                "schemaVersion": 1,
+                "items": [
+                    _item(
+                        id="ocr-no-scripts",
+                        type="ocr_model",
+                        format="ppocr",
+                        source={
+                            "type": "direct",
+                            "files": [
+                                {
+                                    "url": "https://example.com/det.onnx",
+                                    "filename": "det.onnx",
+                                }
+                            ],
+                        },
+                    )
+                ],
+            }
+        )
+        self.assertTrue(any("scripts" in e for e in errors))
+
+    def test_ocr_model_recommended_must_be_boolean(self) -> None:
+        errors = validate_catalog_data(
+            {
+                "schemaVersion": 1,
+                "items": [
+                    _item(
+                        id="ocr-bad-recommended",
+                        type="ocr_model",
+                        format="ppocr",
+                        recommended="yes",
+                        scripts=["latin"],
+                        source={
+                            "type": "direct",
+                            "files": [
+                                {
+                                    "url": "https://example.com/det.onnx",
+                                    "filename": "det.onnx",
+                                }
+                            ],
+                        },
+                    )
+                ],
+            }
+        )
+        self.assertTrue(any("'recommended'" in e for e in errors))
+
+    def test_direct_filename_must_be_non_empty(self) -> None:
+        errors = validate_catalog_data(
+            {
+                "schemaVersion": 1,
+                "items": [
+                    _item(
+                        source={
+                            "type": "direct",
+                            "files": [
+                                {
+                                    "url": "https://example.com/file.bin",
+                                    "filename": " ",
+                                }
+                            ],
+                        }
+                    )
+                ],
+            }
+        )
+        self.assertTrue(any("'filename'" in e for e in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
