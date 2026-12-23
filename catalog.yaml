@@ -194,6 +194,44 @@ items:
         - de_DE.aff
         - de_DE.dic
 
+  - id: hunspell-ru-ru
+    type: hunspell
+    name: Русский словарь словоформ (Hunspell)
+    description: |
+      Русский Hunspell-словарь морфологии (словарь А. И. Лебедева из LibreOffice) для поиска по словоформам и приведения русских слов к начальной форме.
+    translations:
+      en:
+        name: Russian Word-Form Dictionary (Hunspell)
+        description: |
+          Hunspell Russian morphology dictionary (Alexander I. Lebedev's dictionary from LibreOffice) for word-form lookup and lemmatization of Russian words.
+      zh:
+        name: 俄语词形还原词表 (Hunspell)
+        description: |
+          用于俄语词形检索与词形还原的 Hunspell 形态词典（基于 LibreOffice 中的 А. И. Лебедев 俄语词典）。
+      zh_HK:
+        name: 俄語詞形還原詞表 (Hunspell)
+        description: |
+          用於俄語詞形檢索與詞形還原的 Hunspell 形態詞典（基於 LibreOffice 中的 А. И. Лебедев 俄語詞典）。
+      zh_TW:
+        name: 俄語詞形還原詞表 (Hunspell)
+        description: |
+          用於俄語詞形檢索與詞形還原的 Hunspell 形態詞典（基於 LibreOffice 中的 А. И. Лебедев 俄語詞典）。
+    author: Alexander I. Lebedev / LibreOffice
+    # ru_RU.aff/.dic: BSD-3-Clause; see README_ru_RU.txt
+    license: BSD-3-Clause
+    sourceUrl: https://github.com/LibreOffice/dictionaries/tree/master/ru_RU
+    languages:
+      - ru
+    format: hunspell
+    extract: false
+    source:
+      type: github_raw
+      repo: LibreOffice/dictionaries
+      branch: master
+      files:
+        - ru_RU/ru_RU.aff
+        - ru_RU/ru_RU.dic
+
   - id: ppocr-v6-small
     type: ocr_model
     name: PP-OCRv6 Small
@@ -525,3 +563,37 @@ items:
       type: github_release
       repo: greypapl/open-learner-dict
       assetPattern: "open-learner-dict-*-mdx-audio.zip"
+
+  - id: wikdict-en-ru
+    type: dictionary
+    name: Англо-русский словарь FreeDict+WikDict
+    description: |
+      Англо-русский словарь на основе Wiktionary (DBnary), созданный в рамках проектов FreeDict и WikDict. Около 64 600 заголовочных слов, формат StarDict, без офлайн-произношения.
+    translations:
+      en:
+        name: English–Russian FreeDict+WikDict Dictionary
+        description: |
+          English–Russian dictionary based on Wiktionary (DBnary) and produced by the FreeDict and WikDict projects. About 64,600 headwords, StarDict format, without offline audio.
+      zh:
+        name: 英俄词典 (FreeDict+WikDict)
+        description: |
+          基于 Wiktionary（DBnary）、由 FreeDict 与 WikDict 项目生成的英俄词典，约 64,600 个词条。StarDict 格式，不含离线发音。
+      zh_HK:
+        name: 英俄詞典 (FreeDict+WikDict)
+        description: |
+          基於 Wiktionary（DBnary）、由 FreeDict 與 WikDict 專案生成的英俄詞典，約 64,600 個詞條。StarDict 格式，不含離線發音。
+      zh_TW:
+        name: 英俄詞典 (FreeDict+WikDict)
+        description: |
+          基於 Wiktionary（DBnary）、由 FreeDict 與 WikDict 專案生成的英俄詞典，約 64,600 個詞條。StarDict 格式，不含離線發音。
+    author: Karl Bartel / Wiktionary contributors
+    license: CC-BY-SA-4.0
+    sourceUrl: https://www.wikdict.com/
+    languages:
+      - en
+      - ru
+    format: stardict
+    extract: true
+    source:
+      type: direct
+      url: https://download.wikdict.com/dictionaries/stardict/wikdict-en-ru.zip
