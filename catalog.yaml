@@ -634,3 +634,902 @@ items:
     source:
       type: direct
       url: https://download.wikdict.com/dictionaries/stardict/wikdict-en-ru.zip
+
+  - id: bergamot-runtime
+    type: translation_model
+    name: Bergamot Translation Runtime
+    description: |
+      Shared Bergamot WASM runtime required by the offline translation language packs. Installed automatically when needed.
+    author: BrowserMT
+    license: Apache-2.0
+    sourceUrl: https://github.com/browsermt/bergamot-translator
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://registry.npmjs.org/@browsermt/bergamot-translator/-/bergamot-translator-0.4.9.tgz
+          filename: bergamot-translator-0.4.9.tgz
+          sha256: 9011be93222d839d7448ffdf00549d53ce8f541fd782ffc79779d1756397c41f
+
+  - id: bergamot-en-fa
+    type: translation_model
+    name: Bergamot English → Persian
+    description: |
+      Offline Bergamot translation model for English → Persian. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - fa
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-fa/h1-2025_c_TYU1BOTByxOnnkAunO7g/exported/model.enfa.intgemm.alphas.bin.gz
+          filename: model.enfa.intgemm.alphas.bin.gz
+          sha256: 456ad3952bcc59d208c76baba4dcef340ee4239416bd760d6fec27f9a16228f8
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-fa/h1-2025_c_TYU1BOTByxOnnkAunO7g/exported/lex.50.50.enfa.s2t.bin.gz
+          filename: lex.50.50.enfa.s2t.bin.gz
+          sha256: 8542e7fb2bfa3a11b89f8392b8adb0dbbf863cd34569488b7c4535a91c3ae6b4
+          bytes: 3631332
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-fa/h1-2025_c_TYU1BOTByxOnnkAunO7g/exported/vocab.enfa.spm.gz
+          filename: vocab.enfa.spm.gz
+          sha256: 6435d3d9d766159fe192ab90892540b438ad7adb7ab4ea4049f68d0b4cdea3bd
+          bytes: 843133
+
+  - id: bergamot-fa-en
+    type: translation_model
+    name: Bergamot Persian → English
+    description: |
+      Offline Bergamot translation model for Persian → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - fa
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/fa-en/h1-2025_dyvKzoMQToKWHx7bbP-TtQ/exported/model.faen.intgemm.alphas.bin.gz
+          filename: model.faen.intgemm.alphas.bin.gz
+          sha256: aa326306c177e11129de5bfeba518abc499c0b6005492766748a9c9ea6f4c712
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/fa-en/h1-2025_dyvKzoMQToKWHx7bbP-TtQ/exported/lex.50.50.faen.s2t.bin.gz
+          filename: lex.50.50.faen.s2t.bin.gz
+          sha256: 4828cb060bd4375f8aabb85fed39c18aca52b738838394546f2ddbf707a6f28e
+          bytes: 3896420
+        - url: https://offline-translator.davidv.dev/translation/1/models/fa-en/h1-2025_dyvKzoMQToKWHx7bbP-TtQ/exported/vocab.faen.spm.gz
+          filename: vocab.faen.spm.gz
+          sha256: bf36943053883d6c0fc98c2985f676a0a37042e796bad0e3df0a813d9d5393f4
+          bytes: 843153
+
+  - id: bergamot-en-ja
+    type: translation_model
+    name: Bergamot English → Japanese
+    description: |
+      Offline Bergamot translation model for English → Japanese. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - ja
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/model.enja.intgemm.alphas.bin.gz
+          filename: model.enja.intgemm.alphas.bin.gz
+          sha256: 59ae659f9bb63e4f81f474fe3c03d3f4499434b5f9e779fab7c12a45f31fd562
+          bytes: 43849787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/lex.50.50.enja.s2t.bin.gz
+          filename: lex.50.50.enja.s2t.bin.gz
+          sha256: edfb7eb47b98a2689b804ab3614c31b24f1257aa54b1154da3d85e1ae8152d9f
+          bytes: 4128360
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/srcvocab.enja.spm.gz
+          filename: srcvocab.enja.spm.gz
+          sha256: 970c98d174fc01e0339fbabbf45af36a4be3f26f819ec1a5ea1189f71e091889
+          bytes: 796275
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ja/llmaat_finetune10M_qe8_f2_ApiGGQIwTKuF9i_k3n9Q2Q/exported/trgvocab.enja.spm.gz
+          filename: trgvocab.enja.spm.gz
+          sha256: 3b3d9f8f3a034d98d0a476f1794fa79c01e4e98a967ceb6777a66ba2d03ec1e1
+          bytes: 827144
+
+  - id: bergamot-ja-en
+    type: translation_model
+    name: Bergamot Japanese → English
+    description: |
+      Offline Bergamot translation model for Japanese → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - ja
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/ja-en/cjk_retrain_base-memory_NLRJLD_pQFyrvgKtbie2nA/exported/model.jaen.intgemm.alphas.bin.gz
+          filename: model.jaen.intgemm.alphas.bin.gz
+          sha256: 3a603e20bfe1be86071913f9e23ab5129075bc0a8490151020ac4821e4f17302
+          bytes: 43977787
+        - url: https://offline-translator.davidv.dev/translation/1/models/ja-en/cjk_retrain_base-memory_NLRJLD_pQFyrvgKtbie2nA/exported/lex.50.50.jaen.s2t.bin.gz
+          filename: lex.50.50.jaen.s2t.bin.gz
+          sha256: 525f412f0d210536c2933c78ae395fa0bf2b5ee6cc5dda61ebc2e79410ebaee4
+          bytes: 9348172
+        - url: https://offline-translator.davidv.dev/translation/1/models/ja-en/cjk_retrain_base-memory_NLRJLD_pQFyrvgKtbie2nA/exported/vocab.jaen.spm.gz
+          filename: vocab.jaen.spm.gz
+          sha256: 5cb217758bae05877bb3f0c2f612e4e7c1e4cb03c10db11f4a47098d7ae62919
+          bytes: 1443222
+
+  - id: bergamot-de-en
+    type: translation_model
+    name: Bergamot German → English
+    description: |
+      Offline Bergamot translation model for German → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - de
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/exported/model.deen.intgemm.alphas.bin.gz
+          filename: model.deen.intgemm.alphas.bin.gz
+          sha256: 3e6f7c2c2425d10824797270b382bee718ff34af2cab9308841c82ca46dc6f20
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/exported/lex.50.50.deen.s2t.bin.gz
+          filename: lex.50.50.deen.s2t.bin.gz
+          sha256: 113b98460468360cca68c042e1cddf49c4e1931cbb975ed04349c9a3bd607010
+          bytes: 4945796
+        - url: https://offline-translator.davidv.dev/translation/1/models/de-en/retrain_hr2_WZOW24i4QJmIib61LeHfwg/exported/vocab.deen.spm.gz
+          filename: vocab.deen.spm.gz
+          sha256: 69f730becafa48e3bb2c244eab66456877c08959a02f2bd5519b5a3088b62f9c
+          bytes: 810073
+
+  - id: bergamot-en-de
+    type: translation_model
+    name: Bergamot English → German
+    description: |
+      Offline Bergamot translation model for English → German. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - de
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/model.ende.intgemm.alphas.bin.gz
+          filename: model.ende.intgemm.alphas.bin.gz
+          sha256: 8df29d9494d19f47fd5d97c6a73474c6f657e9f81c1a607c431d02befdf3810f
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/lex.50.50.ende.s2t.bin.gz
+          filename: lex.50.50.ende.s2t.bin.gz
+          sha256: 7ed39f1cffbd68a27ddf05bbfe068de2060f1d7e69f1a20e27ae923551dd7393
+          bytes: 4347672
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/vocab.ende.spm.gz
+          filename: vocab.ende.spm.gz
+          sha256: 69f730becafa48e3bb2c244eab66456877c08959a02f2bd5519b5a3088b62f9c
+          bytes: 810073
+
+  - id: bergamot-en-fr
+    type: translation_model
+    name: Bergamot English → French
+    description: |
+      Offline Bergamot translation model for English → French. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - fr
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/model.enfr.intgemm.alphas.bin.gz
+          filename: model.enfr.intgemm.alphas.bin.gz
+          sha256: 6322e296d4fecfe395a8d5723da4ec37ecbe6d7613bb1dfcf4b28e2a47498b68
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/lex.50.50.enfr.s2t.bin.gz
+          filename: lex.50.50.enfr.s2t.bin.gz
+          sha256: 2585ed98d3af0bc949865aedeb390493d591f56870814376e73e4144c41ed059
+          bytes: 4372936
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/vocab.enfr.spm.gz
+          filename: vocab.enfr.spm.gz
+          sha256: 783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a
+          bytes: 814404
+
+  - id: bergamot-fr-en
+    type: translation_model
+    name: Bergamot French → English
+    description: |
+      Offline Bergamot translation model for French → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - fr
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/fr-en/retrain_hr_EFgIftH_RrCyzl5gjemVNg/exported/model.fren.intgemm.alphas.bin.gz
+          filename: model.fren.intgemm.alphas.bin.gz
+          sha256: 15f997bc0d13808b0b0fbd0786e684a3c8a52adcd8071844b76123fdacbf2b90
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/fr-en/retrain_hr_EFgIftH_RrCyzl5gjemVNg/exported/lex.50.50.fren.s2t.bin.gz
+          filename: lex.50.50.fren.s2t.bin.gz
+          sha256: 87c6752ea908f5f0347c10ac0cf7d80d9c2f4f20c81c90168f3e8230b56d4440
+          bytes: 4824120
+        - url: https://offline-translator.davidv.dev/translation/1/models/fr-en/retrain_hr_EFgIftH_RrCyzl5gjemVNg/exported/vocab.fren.spm.gz
+          filename: vocab.fren.spm.gz
+          sha256: 783abf3abe075afdf8d85d233994bef2c3a064e935ab1bed946820aff6ac002a
+          bytes: 814404
+
+  - id: bergamot-en-zh
+    type: translation_model
+    name: Bergamot English → Chinese
+    description: |
+      Offline Bergamot translation model for English → Chinese. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - zh
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/model.enzh.intgemm.alphas.bin.gz
+          filename: model.enzh.intgemm.alphas.bin.gz
+          sha256: 4e5accc141373565ddc8fa1565bceaa8d0c3482a82cab8131c719ebcc6c2157c
+          bytes: 43849787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/lex.50.50.enzh.s2t.bin.gz
+          filename: lex.50.50.enzh.s2t.bin.gz
+          sha256: 8575d8daa10e2dbff316dcdf8e1ce475357bcc2c92bdc63b736a2d5add22f681
+          bytes: 4485184
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/srcvocab.enzh.spm.gz
+          filename: srcvocab.enzh.spm.gz
+          sha256: bd9b65504acc6d9726dd281f7defc2adb7c2c22d0688fe2f84697de25197c8c5
+          bytes: 806952
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-zh/llmaat_finetune10M_qe8_f2_ByQcSxGXQRqGi-UTxYE43g/exported/trgvocab.enzh.spm.gz
+          filename: trgvocab.enzh.spm.gz
+          sha256: aded6993c36e440284d11cec3f6b8aef9c0e43188a772d80be342a713adf223d
+          bytes: 772004
+
+  - id: bergamot-zh-en
+    type: translation_model
+    name: Bergamot Chinese → English
+    description: |
+      Offline Bergamot translation model for Chinese → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - zh
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/zh-en/cjk_retrain_base-memory_cNY_yaJCStGwnTeXgW8A5w/exported/model.zhen.intgemm.alphas.bin.gz
+          filename: model.zhen.intgemm.alphas.bin.gz
+          sha256: 5cd149601802fc8a18124a1c1306144dbbedc058630c4ddb2d53aa76fa9c7c06
+          bytes: 43977787
+        - url: https://offline-translator.davidv.dev/translation/1/models/zh-en/cjk_retrain_base-memory_cNY_yaJCStGwnTeXgW8A5w/exported/lex.50.50.zhen.s2t.bin.gz
+          filename: lex.50.50.zhen.s2t.bin.gz
+          sha256: 8524dd4c93ffd7f0ae7be32f77a7c14fea7cdbbebe34ea6ad0ec368d5ddd8b13
+          bytes: 9219192
+        - url: https://offline-translator.davidv.dev/translation/1/models/zh-en/cjk_retrain_base-memory_cNY_yaJCStGwnTeXgW8A5w/exported/vocab.zhen.spm.gz
+          filename: vocab.zhen.spm.gz
+          sha256: dff594318ab7d8b7b60b844ab98ebe6b932ae8045fab15235404c787715965b3
+          bytes: 1359697
+
+  - id: bergamot-en-ko
+    type: translation_model
+    name: Bergamot English → Korean
+    description: |
+      Offline Bergamot translation model for English → Korean. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - ko
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ko/cjk_retrain_base-memory_GP50C3MpQ9apCWZOW-f3PA/exported/model.enko.intgemm.alphas.bin.gz
+          filename: model.enko.intgemm.alphas.bin.gz
+          sha256: ffe5ef2ce3f2e944055e35310bab186f6a70d533a0ee4394adf716a0e383afbb
+          bytes: 43849787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ko/cjk_retrain_base-memory_GP50C3MpQ9apCWZOW-f3PA/exported/lex.50.50.enko.s2t.bin.gz
+          filename: lex.50.50.enko.s2t.bin.gz
+          sha256: 96efba97d4bb93ab362e5569bea0f115184d2f68d63b67305ee663c18e32fbeb
+          bytes: 6449612
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ko/cjk_retrain_base-memory_GP50C3MpQ9apCWZOW-f3PA/exported/srcvocab.enko.spm.gz
+          filename: srcvocab.enko.spm.gz
+          sha256: 8d4e3141868efd410eb86c2b60d41aa6bc6b46e4c4b2c0b85e3792493c69d802
+          bytes: 791280
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ko/cjk_retrain_base-memory_GP50C3MpQ9apCWZOW-f3PA/exported/trgvocab.enko.spm.gz
+          filename: trgvocab.enko.spm.gz
+          sha256: 2ece21b28dd7022d36127d17423a74dabf544787dfc1cf614f7b565f93a4a1d3
+          bytes: 815353
+
+  - id: bergamot-ko-en
+    type: translation_model
+    name: Bergamot Korean → English
+    description: |
+      Offline Bergamot translation model for Korean → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - ko
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/ko-en/cjk_retrain_base-memory_QgYNtG3BTzKBFSV1wl06Pg/exported/model.koen.intgemm.alphas.bin.gz
+          filename: model.koen.intgemm.alphas.bin.gz
+          sha256: 7cb30cbc0a86e242084756445268a2346136771c92b884d9b4ebb077f67d5507
+          bytes: 43977787
+        - url: https://offline-translator.davidv.dev/translation/1/models/ko-en/cjk_retrain_base-memory_QgYNtG3BTzKBFSV1wl06Pg/exported/lex.50.50.koen.s2t.bin.gz
+          filename: lex.50.50.koen.s2t.bin.gz
+          sha256: b26291f063ce216a74239275f0485534a38111203e59d42a2a56ba62d6eeb196
+          bytes: 8617516
+        - url: https://offline-translator.davidv.dev/translation/1/models/ko-en/cjk_retrain_base-memory_QgYNtG3BTzKBFSV1wl06Pg/exported/vocab.koen.spm.gz
+          filename: vocab.koen.spm.gz
+          sha256: 1c72b740ab793cdc3a8f16913dd6b4e806c77421077dd2d85edeb7be38418598
+          bytes: 1410063
+
+  - id: bergamot-en-es
+    type: translation_model
+    name: Bergamot English → Spanish
+    description: |
+      Offline Bergamot translation model for English → Spanish. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - es
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/model.enes.intgemm.alphas.bin.gz
+          filename: model.enes.intgemm.alphas.bin.gz
+          sha256: 3b1c399511c01c84c36fae5c0524df44096288efdc8236e182b5c97d7ad2244c
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/lex.50.50.enes.s2t.bin.gz
+          filename: lex.50.50.enes.s2t.bin.gz
+          sha256: 7d51237c0a07027dcd61643cfbbb0f8c48597d19907ef53d2cae9d6bec2cf25c
+          bytes: 4198436
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/vocab.enes.spm.gz
+          filename: vocab.enes.spm.gz
+          sha256: 5ae254fa9b15aa182e70fd2a6186b1333c63a29a48043a9224c6aa4fcac058ad
+          bytes: 816054
+
+  - id: bergamot-es-en
+    type: translation_model
+    name: Bergamot Spanish → English
+    description: |
+      Offline Bergamot translation model for Spanish → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - es
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/exported/model.esen.intgemm.alphas.bin.gz
+          filename: model.esen.intgemm.alphas.bin.gz
+          sha256: 4aed7734152ae0045d1a69ae49c86cfda18f53c61f90e95e1d1de1c7c7c3b033
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/exported/lex.50.50.esen.s2t.bin.gz
+          filename: lex.50.50.esen.s2t.bin.gz
+          sha256: e2610211d3b9577d012638fe7e7e74ed7b4b708ce96b9e792e67c282a6492daa
+          bytes: 4636248
+        - url: https://offline-translator.davidv.dev/translation/1/models/es-en/retrain_hr_HbNjJ60BTwmVTbhfFxuduA/exported/vocab.esen.spm.gz
+          filename: vocab.esen.spm.gz
+          sha256: 5ae254fa9b15aa182e70fd2a6186b1333c63a29a48043a9224c6aa4fcac058ad
+          bytes: 816054
+
+  - id: bergamot-en-ru
+    type: translation_model
+    name: Bergamot English → Russian
+    description: |
+      Offline Bergamot translation model for English → Russian. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - ru
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ru/retrain_base-memory_KJ23-iDVTcymG1ZldWY17w/exported/model.enru.intgemm.alphas.bin.gz
+          filename: model.enru.intgemm.alphas.bin.gz
+          sha256: 184cb5cda528eeefc0f75f5d0035d787b71d74af135e3c5608d01ae02ecfb920
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ru/retrain_base-memory_KJ23-iDVTcymG1ZldWY17w/exported/lex.50.50.enru.s2t.bin.gz
+          filename: lex.50.50.enru.s2t.bin.gz
+          sha256: 4d91839726b960e70b6d05c53d0cffd16262832b1c0e1ea99d66f412dcc6a239
+          bytes: 2774540
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ru/retrain_base-memory_KJ23-iDVTcymG1ZldWY17w/exported/vocab.enru.spm.gz
+          filename: vocab.enru.spm.gz
+          sha256: 56ee63e14e8cb926c394242adc3ed7cc602644c3d33058cff2ce2959d52a6258
+          bytes: 904455
+
+  - id: bergamot-ru-en
+    type: translation_model
+    name: Bergamot Russian → English
+    description: |
+      Offline Bergamot translation model for Russian → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - ru
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/exported/model.ruen.intgemm.alphas.bin.gz
+          filename: model.ruen.intgemm.alphas.bin.gz
+          sha256: aa0efa194b3dbd2da129ba0b8db8ef139126cb0914e57072f62061294746f1e2
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/exported/lex.50.50.ruen.s2t.bin.gz
+          filename: lex.50.50.ruen.s2t.bin.gz
+          sha256: c944e753f298bbdf6506388de7257fb48cbd12c83e2807e2c284fc323771895b
+          bytes: 4397908
+        - url: https://offline-translator.davidv.dev/translation/1/models/ru-en/next26_RSpwfHrcSUC_rKTnhOEXzw/exported/vocab.ruen.spm.gz
+          filename: vocab.ruen.spm.gz
+          sha256: de8af5f87e231ee4016cec4bb482e6b584cb1ca34dcb624fc7b8398f25bb35df
+          bytes: 952371
+
+  - id: bergamot-en-hi
+    type: translation_model
+    name: Bergamot English → Hindi
+    description: |
+      Offline Bergamot translation model for English → Hindi. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - hi
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-hi/h1-2025_KoJuCNf_Q42R2Bz6j2jlOQ/exported/model.enhi.intgemm.alphas.bin.gz
+          filename: model.enhi.intgemm.alphas.bin.gz
+          sha256: 18682fa6aa1c1b2f78a6fcbcb354755094d623e65436ef7821720c5213e11a49
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-hi/h1-2025_KoJuCNf_Q42R2Bz6j2jlOQ/exported/lex.50.50.enhi.s2t.bin.gz
+          filename: lex.50.50.enhi.s2t.bin.gz
+          sha256: b473f6fe41cdb7c1dbeeb714fc50314feab77b0af2b2da6f7830ee14492dd847
+          bytes: 3504820
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-hi/h1-2025_KoJuCNf_Q42R2Bz6j2jlOQ/exported/vocab.enhi.spm.gz
+          filename: vocab.enhi.spm.gz
+          sha256: 8017cbf812bae400794c424699b89de90db06ac7a4ca67a420013a9f68b270c1
+          bytes: 925360
+
+  - id: bergamot-hi-en
+    type: translation_model
+    name: Bergamot Hindi → English
+    description: |
+      Offline Bergamot translation model for Hindi → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - hi
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/hi-en/h1-2025_IcUQD-GbSJWB6WV08oDoEw/exported/model.hien.intgemm.alphas.bin.gz
+          filename: model.hien.intgemm.alphas.bin.gz
+          sha256: c82fd6ed3794b79fb9dde0718a22324502a408a9eca73497b5d0a4b8024ec6de
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/hi-en/h1-2025_IcUQD-GbSJWB6WV08oDoEw/exported/lex.50.50.hien.s2t.bin.gz
+          filename: lex.50.50.hien.s2t.bin.gz
+          sha256: e789be33dfdb639e98f5cf9eb01aa945ec3c882f68f3c8860389cf846f0112d8
+          bytes: 4605984
+        - url: https://offline-translator.davidv.dev/translation/1/models/hi-en/h1-2025_IcUQD-GbSJWB6WV08oDoEw/exported/vocab.hien.spm.gz
+          filename: vocab.hien.spm.gz
+          sha256: 9cbc02094ac2ebd75211b3bb6789a9d6fa112ce3c08e897f1645f18b21fbab00
+          bytes: 925436
+
+  - id: bergamot-bn-en
+    type: translation_model
+    name: Bergamot Bengali → English
+    description: |
+      Offline Bergamot translation model for Bengali → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - bn
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/bn-en/h1-2025_XcpBlhA1SyOJCH2UzoIMyQ/exported/model.bnen.intgemm.alphas.bin.gz
+          filename: model.bnen.intgemm.alphas.bin.gz
+          sha256: 14c1d9e92918e8d04cb0ed351ae386c3b5d5c62a6dc601d9515f4c7e6c2a3a56
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/bn-en/h1-2025_XcpBlhA1SyOJCH2UzoIMyQ/exported/lex.50.50.bnen.s2t.bin.gz
+          filename: lex.50.50.bnen.s2t.bin.gz
+          sha256: aea901a6bd8722962551c0349b8570af684444028b62bbff465be9931e6e9800
+          bytes: 4793596
+        - url: https://offline-translator.davidv.dev/translation/1/models/bn-en/h1-2025_XcpBlhA1SyOJCH2UzoIMyQ/exported/vocab.bnen.spm.gz
+          filename: vocab.bnen.spm.gz
+          sha256: 8a6a4de992ccd47bae4227ec6420866374137d6cc88ed6e8b2f16b36322a9d37
+          bytes: 981300
+
+  - id: bergamot-en-bn
+    type: translation_model
+    name: Bergamot English → Bengali
+    description: |
+      Offline Bergamot translation model for English → Bengali. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - bn
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-bn/h1-2025_TYlSskC_Sk6lBlfWRetXmg/exported/model.enbn.intgemm.alphas.bin.gz
+          filename: model.enbn.intgemm.alphas.bin.gz
+          sha256: b63c8d5f8fdc1fcb8bbb2d20c751faab94af67ee1822427665119c93a11f6596
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-bn/h1-2025_TYlSskC_Sk6lBlfWRetXmg/exported/lex.50.50.enbn.s2t.bin.gz
+          filename: lex.50.50.enbn.s2t.bin.gz
+          sha256: 74ad4234a0a9cf57b21d99b34fefc14f7c731d7e76da7940eb0155c13a234b5e
+          bytes: 3207488
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-bn/h1-2025_TYlSskC_Sk6lBlfWRetXmg/exported/vocab.enbn.spm.gz
+          filename: vocab.enbn.spm.gz
+          sha256: 8895bebb290adc2a5ef46710d81be13d341883a8c6c233e0c060f968df0deef4
+          bytes: 981226
+
+  - id: bergamot-ca-en
+    type: translation_model
+    name: Bergamot Catalan → English
+    description: |
+      Offline Bergamot translation model for Catalan → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - ca
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/ca-en/target-side-dedup_xxxxxxxxRxSxxxxxxxxxxA/exported/model.caen.intgemm.alphas.bin.gz
+          filename: model.caen.intgemm.alphas.bin.gz
+          sha256: b7f9c70823052f60c257eb1c4eff893abea3648aa9d1c23c8774e1e5ef061434
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/ca-en/target-side-dedup_xxxxxxxxRxSxxxxxxxxxxA/exported/lex.50.50.caen.s2t.bin.gz
+          filename: lex.50.50.caen.s2t.bin.gz
+          sha256: 74880047539925630601d61aa6c29a0672046236ca6cf33eeaf6f6f6690e914e
+          bytes: 4359552
+        - url: https://offline-translator.davidv.dev/translation/1/models/ca-en/target-side-dedup_xxxxxxxxRxSxxxxxxxxxxA/exported/vocab.caen.spm.gz
+          filename: vocab.caen.spm.gz
+          sha256: 6d22da90905873c2793d0805e34e5c27901b16e7e7a7a427696696f67dfe1f0e
+          bytes: 810273
+
+  - id: bergamot-en-ca
+    type: translation_model
+    name: Bergamot English → Catalan
+    description: |
+      Offline Bergamot translation model for English → Catalan. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - ca
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ca/short-sentences_dqpjVFEaT2WLVB2nV0_H2g/exported/model.enca.intgemm.alphas.bin.gz
+          filename: model.enca.intgemm.alphas.bin.gz
+          sha256: 735881c99ff303e55eb2e92a3b86762523d5dd1a4797b2574b851062051426ee
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ca/short-sentences_dqpjVFEaT2WLVB2nV0_H2g/exported/lex.50.50.enca.s2t.bin.gz
+          filename: lex.50.50.enca.s2t.bin.gz
+          sha256: 8f2151a7fb75454f5167a8df8758ec02ab02c0302893851bad7caa6b729822fb
+          bytes: 4344092
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ca/short-sentences_dqpjVFEaT2WLVB2nV0_H2g/exported/vocab.enca.spm.gz
+          filename: vocab.enca.spm.gz
+          sha256: 64ebcb5f6cb5a954ced615e48a44a85e77a644e4910544014b299b8ee0fa1b1f
+          bytes: 810653
+
+  - id: bergamot-en-nb
+    type: translation_model
+    name: Bergamot English → Norwegian Bokmål
+    description: |
+      Offline Bergamot translation model for English → Norwegian Bokmål. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - nb
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-nb/h1-2025_A0d8NsivR6Szy2dI4Nz6FQ/exported/model.ennb.intgemm.alphas.bin.gz
+          filename: model.ennb.intgemm.alphas.bin.gz
+          sha256: 78429eb7f544361061c9d9ec2f0872adf30b76e4c9ef3dbaab1210a0f2aa19b5
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-nb/h1-2025_A0d8NsivR6Szy2dI4Nz6FQ/exported/lex.50.50.ennb.s2t.bin.gz
+          filename: lex.50.50.ennb.s2t.bin.gz
+          sha256: 0780a1659ef460864ba92da6d58ca6f9056fb8ec8be507c189aeb25ce23e429f
+          bytes: 4234572
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-nb/h1-2025_A0d8NsivR6Szy2dI4Nz6FQ/exported/vocab.ennb.spm.gz
+          filename: vocab.ennb.spm.gz
+          sha256: cad75f2c3eccb9545b571ca32f235e6ffaae6d8a77bfa808cf8068948c421f10
+          bytes: 802190
+
+  - id: bergamot-nb-en
+    type: translation_model
+    name: Bergamot Norwegian Bokmål → English
+    description: |
+      Offline Bergamot translation model for Norwegian Bokmål → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - nb
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported/model.nben.intgemm.alphas.bin.gz
+          filename: model.nben.intgemm.alphas.bin.gz
+          sha256: 00ab7b969156f6c948be59dad4755e47a24eeb31aa39f02f1de7bce43081cc2a
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported/lex.50.50.nben.s2t.bin.gz
+          filename: lex.50.50.nben.s2t.bin.gz
+          sha256: cc07976874c905e859918be71d3fe993c9ec8696d986db2418bb1a16ff4ea500
+          bytes: 4517876
+        - url: https://offline-translator.davidv.dev/translation/1/models/nb-en/h1-2025_YKogHXi6Q4es3P7fEWEaBw/exported/vocab.nben.spm.gz
+          filename: vocab.nben.spm.gz
+          sha256: 23eb1743070efac5a447f4f72aafda69b1985af272cece85a2f0bb08e6fcdeef
+          bytes: 802367
+
+  - id: bergamot-en-ta
+    type: translation_model
+    name: Bergamot English → Tamil
+    description: |
+      Offline Bergamot translation model for English → Tamil. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - ta
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ta/next26-nobcbpcc_RgO3iURPQH2EjhUm533NWA/exported/model.enta.intgemm.alphas.bin.gz
+          filename: model.enta.intgemm.alphas.bin.gz
+          sha256: 83266ea604611756d1c3c358d7bed1fdf79a646c1f701b42c1db501c237c0f3b
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ta/next26-nobcbpcc_RgO3iURPQH2EjhUm533NWA/exported/lex.50.50.enta.s2t.bin.gz
+          filename: lex.50.50.enta.s2t.bin.gz
+          sha256: 3a40b2175a114f3ca0ee5501c12e9636ef46f282304b041001f282baf4a5bc6f
+          bytes: 2746824
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-ta/next26-nobcbpcc_RgO3iURPQH2EjhUm533NWA/exported/vocab.enta.spm.gz
+          filename: vocab.enta.spm.gz
+          sha256: c4fd3cbcec4e7c8a80b7c0656092fb482b9f266b1e8c6cb171f81af394f0f899
+          bytes: 1097357
+
+  - id: bergamot-ta-en
+    type: translation_model
+    name: Bergamot Tamil → English
+    description: |
+      Offline Bergamot translation model for Tamil → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - ta
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/ta-en/next26_dwRqBIcMSDG7drW2_xDIMA/exported/model.taen.intgemm.alphas.bin.gz
+          filename: model.taen.intgemm.alphas.bin.gz
+          sha256: 5413fca6c35cd9c50157df1ebd425d6ca02713bfedc1ba7e5fb3050a437b13b6
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/ta-en/next26_dwRqBIcMSDG7drW2_xDIMA/exported/lex.50.50.taen.s2t.bin.gz
+          filename: lex.50.50.taen.s2t.bin.gz
+          sha256: 2eb77117d9997984fe700c386126865a6ca951fcfb78b3c29b2921a6a770d63a
+          bytes: 4940884
+        - url: https://offline-translator.davidv.dev/translation/1/models/ta-en/next26_dwRqBIcMSDG7drW2_xDIMA/exported/vocab.taen.spm.gz
+          filename: vocab.taen.spm.gz
+          sha256: 5ce5f840335d9cbbbd76ef160ee2566ebe239d820d66a827996f40dd01467a92
+          bytes: 1104678
+
+  - id: bergamot-bg-en
+    type: translation_model
+    name: Bergamot Bulgarian → English
+    description: |
+      Offline Bergamot translation model for Bulgarian → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - bg
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/bg-en/retrain_hr_WvwHu4k6TgmJ2YTvL4Mu2g/exported/model.bgen.intgemm.alphas.bin.gz
+          filename: model.bgen.intgemm.alphas.bin.gz
+          sha256: 78f7e6e1435cc2d4a29cf597f493187fe29ddb9ce9d3766c287e2e6d37052d01
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/bg-en/retrain_hr_WvwHu4k6TgmJ2YTvL4Mu2g/exported/lex.50.50.bgen.s2t.bin.gz
+          filename: lex.50.50.bgen.s2t.bin.gz
+          sha256: e661dfdd88aa9ff9606f237a60c910d97c2e710960199589579f628c5d8aa899
+          bytes: 4355920
+        - url: https://offline-translator.davidv.dev/translation/1/models/bg-en/retrain_hr_WvwHu4k6TgmJ2YTvL4Mu2g/exported/vocab.bgen.spm.gz
+          filename: vocab.bgen.spm.gz
+          sha256: 4bafad5fcc0e771ed82233d1e99d69dcb96487b430702f7e688615c8a61f3df4
+          bytes: 922482
+
+  - id: bergamot-en-bg
+    type: translation_model
+    name: Bergamot English → Bulgarian
+    description: |
+      Offline Bergamot translation model for English → Bulgarian. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - bg
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-bg/retrain_hr_eAF9fkYRScmBmvvfdT4XWw/exported/model.enbg.intgemm.alphas.bin.gz
+          filename: model.enbg.intgemm.alphas.bin.gz
+          sha256: e2b30db98ac6706efc893067a74e51f36f015a8f820fe8a4f0f5052fa6a22f30
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-bg/retrain_hr_eAF9fkYRScmBmvvfdT4XWw/exported/lex.50.50.enbg.s2t.bin.gz
+          filename: lex.50.50.enbg.s2t.bin.gz
+          sha256: 93d4ca4412db269cc4164cbfa04c08edd0f65690c8264d6215a0522d4a13ec1a
+          bytes: 3075948
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-bg/retrain_hr_eAF9fkYRScmBmvvfdT4XWw/exported/vocab.enbg.spm.gz
+          filename: vocab.enbg.spm.gz
+          sha256: 4bafad5fcc0e771ed82233d1e99d69dcb96487b430702f7e688615c8a61f3df4
+          bytes: 922482
+
+  - id: bergamot-en-vi
+    type: translation_model
+    name: Bergamot English → Vietnamese
+    description: |
+      Offline Bergamot translation model for English → Vietnamese. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - en
+      - vi
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/model.envi.intgemm.alphas.bin.gz
+          filename: model.envi.intgemm.alphas.bin.gz
+          sha256: 04fa6044593a404c2aa02b3096f203880852df6f8f41e5eb966ed9f2b4366737
+          bytes: 31561787
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/lex.50.50.envi.s2t.bin.gz
+          filename: lex.50.50.envi.s2t.bin.gz
+          sha256: 18116817fcd3d24dcdfd97cb57e9e60472800dae3b8a007f6f36d61d645f699c
+          bytes: 4597684
+        - url: https://offline-translator.davidv.dev/translation/1/models/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/vocab.envi.spm.gz
+          filename: vocab.envi.spm.gz
+          sha256: 76daa9a49e393e50c865c889290e4dc36e9453e5e1ec9df7b9f3bc39ea782537
+          bytes: 785200
+
+  - id: bergamot-vi-en
+    type: translation_model
+    name: Bergamot Vietnamese → English
+    description: |
+      Offline Bergamot translation model for Vietnamese → English. Requires the Bergamot runtime.
+    author: BrowserMT / davidv
+    license: Apache-2.0
+    sourceUrl: https://offline-translator.davidv.dev/
+    languages:
+      - vi
+      - en
+    format: bergamot
+    extract: false
+    source:
+      type: direct
+      files:
+        - url: https://offline-translator.davidv.dev/translation/1/models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/model.vien.intgemm.alphas.bin.gz
+          filename: model.vien.intgemm.alphas.bin.gz
+          sha256: de4bf2b9ffb4d910e32720ec3a43655fb6f4062ce5219332f824fc1bdca7a5f4
+          bytes: 17141051
+        - url: https://offline-translator.davidv.dev/translation/1/models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/lex.50.50.vien.s2t.bin.gz
+          filename: lex.50.50.vien.s2t.bin.gz
+          sha256: 3a071ed3d982f6eb6ee116b84067bf70041e4229e43ea65ecb6d7c2796e8851b
+          bytes: 3910184
+        - url: https://offline-translator.davidv.dev/translation/1/models/vi-en/spring-2024_Nc0SHbrgQaiFt4_FmKBXOA/exported/vocab.vien.spm.gz
+          filename: vocab.vien.spm.gz
+          sha256: cb152765d1e71ea3cf96fdb339c764b7201be7b9ab32e20cfebcf16a20fc0939
+          bytes: 757250
