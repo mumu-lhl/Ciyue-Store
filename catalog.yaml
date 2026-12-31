@@ -641,7 +641,7 @@ items:
     description: |
       Shared Bergamot WASM runtime required by the offline translation language packs. Installed automatically when needed.
     author: BrowserMT
-    license: Apache-2.0
+    license: MPL-2.0
     sourceUrl: https://github.com/browsermt/bergamot-translator
     format: bergamot
     extract: false
@@ -657,9 +657,9 @@ items:
     name: Bergamot English → Persian
     description: |
       Offline Bergamot translation model for English → Persian. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - fa
@@ -686,9 +686,9 @@ items:
     name: Bergamot Persian → English
     description: |
       Offline Bergamot translation model for Persian → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - fa
       - en
@@ -715,9 +715,9 @@ items:
     name: Bergamot English → Japanese
     description: |
       Offline Bergamot translation model for English → Japanese. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - ja
@@ -748,9 +748,9 @@ items:
     name: Bergamot Japanese → English
     description: |
       Offline Bergamot translation model for Japanese → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - ja
       - en
@@ -777,9 +777,9 @@ items:
     name: Bergamot German → English
     description: |
       Offline Bergamot translation model for German → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - de
       - en
@@ -806,9 +806,9 @@ items:
     name: Bergamot English → German
     description: |
       Offline Bergamot translation model for English → German. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - de
@@ -835,9 +835,9 @@ items:
     name: Bergamot English → French
     description: |
       Offline Bergamot translation model for English → French. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - fr
@@ -864,9 +864,9 @@ items:
     name: Bergamot French → English
     description: |
       Offline Bergamot translation model for French → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - fr
       - en
@@ -893,9 +893,9 @@ items:
     name: Bergamot English → Chinese
     description: |
       Offline Bergamot translation model for English → Chinese. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - zh
@@ -926,9 +926,9 @@ items:
     name: Bergamot Chinese → English
     description: |
       Offline Bergamot translation model for Chinese → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - zh
       - en
@@ -955,9 +955,9 @@ items:
     name: Bergamot English → Korean
     description: |
       Offline Bergamot translation model for English → Korean. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - ko
@@ -988,9 +988,9 @@ items:
     name: Bergamot Korean → English
     description: |
       Offline Bergamot translation model for Korean → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - ko
       - en
@@ -1017,9 +1017,9 @@ items:
     name: Bergamot English → Spanish
     description: |
       Offline Bergamot translation model for English → Spanish. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - es
@@ -1046,9 +1046,9 @@ items:
     name: Bergamot Spanish → English
     description: |
       Offline Bergamot translation model for Spanish → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - es
       - en
@@ -1075,9 +1075,9 @@ items:
     name: Bergamot English → Russian
     description: |
       Offline Bergamot translation model for English → Russian. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - ru
@@ -1104,9 +1104,9 @@ items:
     name: Bergamot Russian → English
     description: |
       Offline Bergamot translation model for Russian → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - ru
       - en
@@ -1133,9 +1133,9 @@ items:
     name: Bergamot English → Hindi
     description: |
       Offline Bergamot translation model for English → Hindi. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - hi
@@ -1162,9 +1162,9 @@ items:
     name: Bergamot Hindi → English
     description: |
       Offline Bergamot translation model for Hindi → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - hi
       - en
@@ -1191,9 +1191,9 @@ items:
     name: Bergamot Bengali → English
     description: |
       Offline Bergamot translation model for Bengali → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - bn
       - en
@@ -1220,9 +1220,9 @@ items:
     name: Bergamot English → Bengali
     description: |
       Offline Bergamot translation model for English → Bengali. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - bn
@@ -1249,9 +1249,9 @@ items:
     name: Bergamot Catalan → English
     description: |
       Offline Bergamot translation model for Catalan → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - ca
       - en
@@ -1278,9 +1278,9 @@ items:
     name: Bergamot English → Catalan
     description: |
       Offline Bergamot translation model for English → Catalan. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - ca
@@ -1307,9 +1307,9 @@ items:
     name: Bergamot English → Norwegian Bokmål
     description: |
       Offline Bergamot translation model for English → Norwegian Bokmål. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - nb
@@ -1336,9 +1336,9 @@ items:
     name: Bergamot Norwegian Bokmål → English
     description: |
       Offline Bergamot translation model for Norwegian Bokmål → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - nb
       - en
@@ -1365,9 +1365,9 @@ items:
     name: Bergamot English → Tamil
     description: |
       Offline Bergamot translation model for English → Tamil. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - ta
@@ -1394,9 +1394,9 @@ items:
     name: Bergamot Tamil → English
     description: |
       Offline Bergamot translation model for Tamil → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - ta
       - en
@@ -1423,9 +1423,9 @@ items:
     name: Bergamot Bulgarian → English
     description: |
       Offline Bergamot translation model for Bulgarian → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - bg
       - en
@@ -1452,9 +1452,9 @@ items:
     name: Bergamot English → Bulgarian
     description: |
       Offline Bergamot translation model for English → Bulgarian. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - bg
@@ -1481,9 +1481,9 @@ items:
     name: Bergamot English → Vietnamese
     description: |
       Offline Bergamot translation model for English → Vietnamese. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - en
       - vi
@@ -1510,9 +1510,9 @@ items:
     name: Bergamot Vietnamese → English
     description: |
       Offline Bergamot translation model for Vietnamese → English. Requires the Bergamot runtime.
-    author: BrowserMT / davidv
-    license: Apache-2.0
-    sourceUrl: https://offline-translator.davidv.dev/
+    author: Mozilla (Firefox Translations models)
+    license: MPL-2.0
+    sourceUrl: https://github.com/mozilla/firefox-translations-models
     languages:
       - vi
       - en
