@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 
 import yaml
 
-VALID_TYPES = {"dictionary", "hunspell", "audio", "ocr_model"}
+VALID_TYPES = {"dictionary", "hunspell", "audio", "ocr_model", "translation_model"}
 VALID_FORMATS = {
     "mdx",
     "stardict",
@@ -22,6 +22,7 @@ VALID_FORMATS = {
     "audio_zip",
     "audio_zips",
     "ppocr",
+    "bergamot",
 }
 VALID_SOURCE_TYPES = {"github_release", "github_raw", "direct"}
 REPO_PATTERN = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
@@ -234,13 +235,31 @@ def validate_catalog_data(data: Any) -> list[str]:
                 )
             elif valid_list:
                 for f in files:
+                    if not isinstance(f, dict):
+                        continue
                     if (
-                        isinstance(f, dict)
-                        and "filename" in f
+                        "filename" in f
                         and not _is_non_empty_str(f.get("filename"))
                     ):
                         errors.append(
                             f"{label}: direct file 'filename' must be a non-empty string."
+                        )
+                    if "sha256" in f and (
+                        not _is_non_empty_str(f.get("sha256"))
+                        or not re.fullmatch(
+                            r"[0-9a-fA-F]{64}", f["sha256"].strip()
+                        )
+                    ):
+                        errors.append(
+                            f"{label}: direct file 'sha256' must be a 64-hex digest."
+                        )
+                    if "bytes" in f and (
+                        not isinstance(f["bytes"], int)
+                        or isinstance(f["bytes"], bool)
+                        or f["bytes"] <= 0
+                    ):
+                        errors.append(
+                            f"{label}: direct file 'bytes' must be a positive integer."
                         )
 
     return errors
