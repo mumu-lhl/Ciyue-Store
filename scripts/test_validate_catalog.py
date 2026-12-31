@@ -244,6 +244,34 @@ class ValidateCatalogTest(unittest.TestCase):
         )
         self.assertTrue(any("'filename'" in e for e in errors))
 
+    def test_translation_model_bergamot_with_digests_is_accepted(self) -> None:
+        item = _item(
+            item_type="translation_model",
+            item_format="bergamot",
+            source={
+                "type": "direct",
+                "files": [
+                    {
+                        "url": "https://example.com/model.bin.gz",
+                        "filename": "model.bin.gz",
+                        "sha256": "a" * 64,
+                        "bytes": 1024,
+                    }
+                ],
+            },
+        )
+        self.assertEqual(validate_catalog_data({"schemaVersion": 1, "items": [item]}), [])
+
+    def test_direct_file_sha256_and_bytes_are_validated(self) -> None:
+        for bad in ({"sha256": "not-hex"}, {"sha256": "a" * 63}, {"bytes": 0}, {"bytes": -1}):
+            entry = {"url": "https://example.com/f.bin", "filename": "f.bin"}
+            entry.update(bad)
+            item = _item(
+                source={"type": "direct", "files": [entry]},
+            )
+            errors = validate_catalog_data({"schemaVersion": 1, "items": [item]})
+            self.assertTrue(errors, msg=f"expected error for {bad}")
+
 
 if __name__ == "__main__":
     unittest.main()
